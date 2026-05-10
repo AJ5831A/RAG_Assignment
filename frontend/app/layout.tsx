@@ -65,14 +65,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               >
                 <span className="text-jet-mute mr-1">02</span>telemetry
               </Link>
-              <a
-                href="https://github.com/dibyo10/RAG_Assignment"
-                target="_blank"
-                rel="noreferrer"
-                className="relative pb-1 hover:text-signal transition-colors"
-              >
-                <span className="text-jet-mute mr-1">03</span>source
-              </a>
             </nav>
           </div>
         </header>
